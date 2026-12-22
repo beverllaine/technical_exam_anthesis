@@ -14,7 +14,6 @@ class TestExecutionReport implements Reporter {
   } > = [];
 
   onTestEnd(test: TestCase, result: TestResult) {
-    // Extracts all describe block titles (handles single, multiple, and nested describes)
     const describeTitles = test.titlePath().slice(2, -1);
     const fullSuiteName = describeTitles.length > 0 ? describeTitles.join(' > ') : 'Root';
 
@@ -25,7 +24,7 @@ class TestExecutionReport implements Reporter {
       Status: result.status.toUpperCase(),
       'Duration (ms)': result.duration,
       Error: result.error?.message
-        ? result.error.message.replace(/\u001b\[[0-9;]*m/g, '') // Strips terminal color codes
+        ? result.error.message.replace(/\u001b\[[0-9;]*m/g, '')
         : '',
     });
   }
@@ -33,7 +32,7 @@ class TestExecutionReport implements Reporter {
   onEnd(result: FullResult) {
     const outputDir = 'test-results';
     if (!fs.existsSync(outputDir)) {
-      fs.mkdirSync(outputDir, { recursive: true });
+      fs.mkdir(outputDir, { recursive: true });
     }
 
     const worksheet = XLSX.utils.json_to_sheet(this.results);

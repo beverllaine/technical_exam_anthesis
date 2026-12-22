@@ -49,7 +49,7 @@ test.describe('Story 2- Purchase Flow',{tag:['@regression','@purchase-flow']}, (
                 await checkoutpage.verifyCheckoutYourInformationIsBlocked();
                 return;
             }
-            if ( data.username === 'standar_user' || data.username === 'visual_user' ) {
+            if ( data.username === 'standard_user' || data.username === 'visual_user' ) {
                 await inventorypage.verifySuccessfulLogin();
                 await inventorypage.selectFirstProduct();
                 await inventorypage.gotoCart();
