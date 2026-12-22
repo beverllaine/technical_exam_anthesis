@@ -1,0 +1,9 @@
+{
+    "firstname":"tezz",
+    "lastname":"yuzzer",
+    "postalCode":"1000",
+    "paymentInformation":"SauceCard #31337",
+    "shippingInformation":"Free Pony Express Delivery!",
+    "tax":"$2.40",
+    "total":"$32.39"
+}

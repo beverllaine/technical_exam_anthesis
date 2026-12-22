@@ -4,7 +4,8 @@ import path from 'path';
 export type columnInExcel ={
     username: string;
     password: string;
-    expected_run: string
+    login_run: string;
+    purchase_run: string;
 };
 
 export function readExcel(filePath: string, sheetname: string): columnInExcel[]{
