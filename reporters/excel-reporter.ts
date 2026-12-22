@@ -40,7 +40,7 @@ class TestExecutionReport implements Reporter {
     XLSX.utils.book_append_sheet(workbook, worksheet, 'Execution Report');
 
     const getCurrentDate = Date.now()
-    const filePath = path.join(outputDir, `Sanoy_Beverly Ellaine_Automation_Exam_${getCurrentDate}.xlsx`);
+    const filePath = path.join(outputDir, `Sanoy_BeverlyEllaine_Automation_Exam_ResultsReport_${getCurrentDate}.xlsx`);
     XLSX.writeFile(workbook, filePath);
     console.log(`\nExcel report generated: ${filePath}`);
   }
