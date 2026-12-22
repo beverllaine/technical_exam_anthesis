@@ -37,10 +37,6 @@ export class LoginPage{
         await this.loginButton.click();
     }
 
-    async verifySuccessfulLogin(){
-        await expect(this.page).toHaveURL(/\/inventory.html/)
-    } 
-
     async verifyFailedLogin(){
         await expect(this.errorMessage).toBeVisible();
         await expect(this.errorMessage).toContainText('Epic sadface: Sorry, this user has been locked out.')
