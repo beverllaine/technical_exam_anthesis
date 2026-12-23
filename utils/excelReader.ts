@@ -5,7 +5,6 @@ export type columnInExcel ={
     username: string;
     password: string;
     login_run: string;
-    purchase_run: string;
 };
 
 export function readExcel(filePath: string, sheetname: string): columnInExcel[]{
