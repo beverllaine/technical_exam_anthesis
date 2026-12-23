@@ -34,7 +34,7 @@ test.describe('Story 2- Purchase Flow',{tag:['@regression','@purchase-flow']}, (
             await loginpage.gotoLogin();
             await loginpage.verifyLoginPageSuccessfullyLoaded();
             await loginpage.enterLoginCredential(data.username, data.password);
-            if (data.username === 'locked_out_user') { //data.login_run === 'fail' && data.purchase_run === 'skip' && 
+            if (data.username === 'locked_out_user') {
                 await loginpage.verifyFailedLogin();
                 return;
             }
